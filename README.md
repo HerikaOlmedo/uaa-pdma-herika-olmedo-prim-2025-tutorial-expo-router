@@ -47,8 +47,8 @@ Implementa una **navegación con pestañas (Tabs)** utilizando Expo Router, con 
 
 ### 1️⃣ Clonar el repositorio
 ```bash
-git clone https://github.com/HerikaOlmedo/uaa-pdma-olmedo-herika-prim-2025-tutorial-expo-router.git
-cd uaa-pdma-olmedo-herika-prim-2025-tutorial-expo-router
+git clone https://github.com/HerikaOlmedo/uaa-pdma-herika-olmedo-prim-2025-tutorial-expo-router.git
+cd uaa-pdma-herika-olmedo-prim-2025-tutorial-expo-router
 
 ## ⚙️ Tecnologías utilizadas  
 - [Expo](https://expo.dev/)  
@@ -64,4 +64,4 @@ cd uaa-pdma-olmedo-herika-prim-2025-tutorial-expo-router
 ```bash
 git clone https://github.com/HerikaOlmedo/uaa-pdma-herika-olmedo-prim-2025-tutorial-expo-router.git
 
-cd uaa-pdma-olmedo-herika-prim-2025-tutorial-expo-router
+cd uaa-pdma-herika-olmedo-prim-2025-tutorial-expo-router
