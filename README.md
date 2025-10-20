@@ -62,5 +62,6 @@ cd uaa-pdma-olmedo-herika-prim-2025-tutorial-expo-router
 
 ### 1️⃣ Clonar el repositorio
 ```bash
-git clone https://github.com/HerikaOlmedo/uaa-pdma-olmedo-herika-prim-2025-tutorial-expo-router.git
+git clone https://github.com/HerikaOlmedo/uaa-pdma-herika-olmedo-prim-2025-tutorial-expo-router.git
+
 cd uaa-pdma-olmedo-herika-prim-2025-tutorial-expo-router
